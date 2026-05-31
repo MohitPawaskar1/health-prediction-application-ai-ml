@@ -1,0 +1,19 @@
+glucose,haemoglobin,cholesterol,risk
+80,14,180,Healthy
+90,15,190,Healthy
+100,14,210,Healthy
+120,13,220,Low Risk
+130,12,230,Low Risk
+145,11,240,Moderate Risk
+150,10,250,Moderate Risk
+160,9,260,High Risk
+170,8,280,High Risk
+180,8,300,High Risk
+110,13,200,Healthy
+125,12,235,Low Risk
+140,11,245,Moderate Risk
+155,10,255,High Risk
+135,12,225,Low Risk
+95,14,185,Healthy
+165,9,275,High Risk
+148,11,242,Moderate Risk
